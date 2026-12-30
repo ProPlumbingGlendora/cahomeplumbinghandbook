@@ -1,0 +1,95 @@
+
+/* California Homeowner Plumbing Handbook
+   Editorial theme: charcoal, warm ivory and muted copper.
+*/
+
+:root {
+    --handbook-ink: #1e2d35;
+    --handbook-muted: #62727a;
+    --handbook-sand: #f2eee5;
+    --handbook-copper: #ad714d;
+    --handbook-line: #dce2df;
+    --handbook-white: #ffffff;
+}
+
+.md-header {
+    background: var(--handbook-ink);
+}
+
+.md-tabs {
+    background: #2b3e48;
+}
+
+.md-main {
+    background: #fbfaf7;
+}
+
+.md-content h1 {
+    color: var(--handbook-ink);
+    font-weight: 750;
+    letter-spacing: -0.035em;
+}
+
+.md-content h2 {
+    color: #314852;
+    border-bottom: 1px solid var(--handbook-line);
+    padding-bottom: 0.35rem;
+    margin-top: 2rem;
+}
+
+.md-content p,
+.md-content li {
+    line-height: 1.75;
+}
+
+.md-content img {
+    border-radius: 14px;
+    box-shadow: 0 10px 28px rgba(30, 45, 53, 0.10);
+}
+
+.md-typeset a {
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.md-typeset a:hover {
+    color: var(--handbook-copper);
+}
+
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li {
+    border: 1px solid var(--handbook-line);
+    border-radius: 14px;
+    background: var(--handbook-white);
+    box-shadow: 0 8px 22px rgba(30, 45, 53, 0.045);
+}
+
+.md-typeset .admonition,
+.md-typeset details {
+    border-radius: 12px;
+}
+
+.md-footer {
+    background: var(--handbook-ink);
+}
+
+.md-typeset table:not([class]) {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.md-typeset blockquote {
+    border-left-color: var(--handbook-copper);
+}
+
+.md-typeset hr {
+    border-bottom-color: var(--handbook-line);
+}
+
+.home-intro {
+    border-left: 4px solid var(--handbook-copper);
+    background: var(--handbook-sand);
+    padding: 1rem 1.2rem;
+    border-radius: 0 12px 12px 0;
+    margin: 1.5rem 0;
+}
